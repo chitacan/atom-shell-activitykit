@@ -1,3 +1,5 @@
+
+
 # atom-shell-activitykit
 
 visualize android activity stack. Based on [d3](http://d3js.org) & [activitykit](https://github.com/chitacan/activitykit) & [electron](https://github.com/atom/electron)
@@ -9,6 +11,7 @@ visualize android activity stack. Based on [d3](http://d3js.org) & [activitykit]
 * Android SDK (especially `adb`)
 * Android supported device or emulator (tested on >= 4.4)
 * [node.js](https://nodejs.org/)
+* [bower](https://bower.io/)
 
 ## run
 
